@@ -4,9 +4,9 @@ Use the Index on the right to learn details, how to install and configure this a
 Your suggestions, bug reports, feature requests, and proposed code changes are always welcome!
 * Bug reports and feature requests can be done [here](https://github.com/kx1t/docker-planefence/issues)
 * This repository has 3 branches:
-** [Main](https://github.com/kx1t/docker-planefence/tree/main) contains the major releases. The version in this branch is automatically built into a Docker container that is available here: https://hub.docker.com/repository/docker/kx1t/planefence. It can be pulled with `docker pull kx1t/planefence`
-** [Dev](https://github.com/kx1t/docker-planefence/tree/dev) is the active development branch. Intermediate code changes are pushed here. Code may be incomplete and probably contains major bugs. This branch is useful if you're helping to develop the next new feature, but it's not production or release ready.
-** [Pr](https://github.com/kx1t/docker-planefence/tree/pr) contains a release candidate version. If we aren't ready to create a release, this branch may be stale / out of date / non-existent. Contact the author before downloading this.
+    - [Main](https://github.com/kx1t/docker-planefence/tree/main) contains the major releases. The version in this branch is automatically built into a Docker container that is available here: https://hub.docker.com/repository/docker/kx1t/planefence. It can be pulled with `docker pull kx1t/planefence`
+    - [Dev](https://github.com/kx1t/docker-planefence/tree/dev) is the active development branch. Intermediate code changes are pushed here. Code may be incomplete and probably contains major bugs. This branch is useful if you're helping to develop the next new feature, but it's not production or release ready.
+    - [Pr](https://github.com/kx1t/docker-planefence/tree/pr) contains a release candidate version. If we aren't ready to create a release, this branch may be stale / out of date / non-existent. Contact the author before downloading this.
 * If you need further support, please join the #planefence channel at the [SDR Enthusiasts Discord Server](https://discord.gg/VDT25xNZzV). If you need immediate help, please add "@ramonk" to your message. 
 
 ## What is it?
@@ -16,14 +16,6 @@ This repository contains Planefence, which is an add-on to `readsb`, `dump1090`,
 Planefence will create a log of aircraft heard by your Feeder Station that are within a "fence", that is, less than a certain distance and lower than a certain
 altitude from your station. This log is displayed on a website and is also made available in daily CSV files.
 Furthermore, Planefence can send a Tweet for every plane in the fence, and (coming soon!) will be able to collect noise figures to see how loud the aircraft are that fly above your Feeder Station.
-
-## Supported Platforms
-Planefence is deployed as a Docker container and is pre-built for the following architectures:
-- linux/ARMv6 (armel): older Raspberry Pi's
-- linux/ARMv7 (armhf): Raspberry Pi 3B+ / 4B with the standard 32 bits Raspberry OS (tested on Busted, may work but untested on Stretch or Jessie)
-- linux/ARM64: Raspberry Pi 4B with Ubuntu 64 bits OS
-- linux/AMD64: 64-bits PC architecture (Intel or AMD) running Debian Linux (incl. Ubuntu)
-- linux/i386: 32-bits PC architecture (Intel or AMD) running Debian Linux (incl. Ubuntu)
 
 The Docker container can be accessed on [Dockerhub (kx1t/planefence)](https://hub.docker.com/repository/docker/kx1t/planefence) and can be pulled directy using this Docker command: `docker pull kx1t/planefence`.
 
