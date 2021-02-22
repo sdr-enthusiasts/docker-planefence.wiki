@@ -1,4 +1,13 @@
-# Planefence (dockerized)
+# Planefence (Dockerized)
+
+Use the Index on the right to learn details, how to install and configure this application, and how to implement a more complex configuration.
+Your suggestions, bug reports, feature requests, and proposed code changes are always welcome!
+* Bug reports and feature requests can be done [here](https://github.com/kx1t/docker-planefence/issues)
+* This repository has 3 branches:
+** [Main](https://github.com/kx1t/docker-planefence/tree/main) contains the major releases. The version in this branch is automatically built into a Docker container that is available here: https://hub.docker.com/repository/docker/kx1t/planefence. It can be pulled with `docker pull kx1t/planefence`
+** [Dev](https://github.com/kx1t/docker-planefence/tree/dev) is the active development branch. Intermediate code changes are pushed here. Code may be incomplete and probably contains major bugs. This branch is useful if you're helping to develop the next new feature, but it's not production or release ready.
+** [Pr](https://github.com/kx1t/docker-planefence/tree/pr) contains a release candidate version. If we aren't ready to create a release, this branch may be stale / out of date / non-existent. Contact the author before downloading this.
+* If you need further support, please join the #planefence channel at the [SDR Enthusiasts Discord Server](https://discord.gg/VDT25xNZzV). If you need immediate help, please add "@ramonk" to your message. 
 
 ## What is it?
 
