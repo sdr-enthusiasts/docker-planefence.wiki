@@ -1,4 +1,3 @@
-# Supported Platforms
 Planefence is deployed as a Docker container and is pre-built for the following architectures:
 - linux/ARMv6 (armel): older Raspberry Pi's
 - linux/ARMv7 (armhf): Raspberry Pi 3B+ / 4B with the standard 32 bits Raspberry OS (tested on Busted, may work but untested on Stretch or Jessie)
